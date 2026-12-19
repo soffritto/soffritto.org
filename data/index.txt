@@ -19,6 +19,7 @@
     - [16th term (from 2022-09-01 to 2023-08-31)](/docs/financial_result_16.pdf 'financial_result_16.pdf')
     - [17th term (from 2023-09-01 to 2024-08-31)](/docs/financial_result_17.pdf 'financial_result_17.pdf')
     - [18th term (from 2024-09-01 to 2025-08-31)](/docs/financial_result_18.pdf 'financial_result_18.pdf')
+    - [19th term (from 2025-09-01 to 2026-08-31)](/docs/financial_result_18.pdf 'financial_result_18.pdf')
 - [blog](http://journal.soffritto.org/ 'http://journal.soffritto.org/')
 - [github](http://github.com/nobuo-danjou 'http://github.com/nobuo-danjou')
 - [contact](mailto:danjou@soffritto.org 'danjou@soffritto.org')
