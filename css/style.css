@@ -1,6 +1,18 @@
 :root {
     --accent: #FCC800;
     --text: #333;
+    --bg: #fff;
+    color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --text: #ddd;
+        --bg: #1a1a1a;
+    }
+    a:hover,
+    a:focus-visible {
+        color: var(--bg);
+    }
 }
 * {
     box-sizing: border-box;
@@ -9,7 +21,7 @@ body {
     margin: clamp(1rem, 4vw, 30px);
     padding: clamp(1rem, 4vw, 30px);
     border: 2px solid var(--accent);
-    background: #fff;
+    background: var(--bg);
     color: var(--text);
     font-family: system-ui, sans-serif;
     line-height: 1.8;
